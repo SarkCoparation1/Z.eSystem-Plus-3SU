@@ -1,7 +1,5 @@
 # Z.eSystem Plus 3SU
 
-This system is a version of the Z.eSystem Plus 3 that has received minor updates.
-
 A operating system written from scratch in **Assembly** and **C++** for the **x86 BIOS** platform.
 
 > **Status:** Active Development
